@@ -1,4 +1,4 @@
 GREEN
-Last run: 2026-11-29T03:24:51.437398
-Reason: PDF FSA_Records_202627.pdf (2557860 bytes) uploaded successfully. Records: intakes=47, daily=66, deliveries=7, pest=16, prod=32
+Last run: 2026-11-30T03:52:51.133625
+Reason: PDF FSA_Records_202627.pdf (2557864 bytes) uploaded successfully. Records: intakes=47, daily=66, deliveries=7, pest=16, prod=32
 Backup: OK - 7642515 bytes, intakes=47, deliveries=516, app_config=14, files=latest+weekday+month
