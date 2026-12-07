@@ -1,57 +1,57 @@
-=== Run started 2026-12-06T03:38:18.949342 ===
+=== Run started 2026-12-07T03:55:22.148024 ===
 Python: 3.11.18 (main, Oct 26 2026, 02:48:29) [GCC 15.2.0]
 Working dir: /home/runner/work/fsa-records/fsa-records
 Script dir: /home/runner/work/fsa-records/fsa-records/scripts
 
-[2026-12-06 03:38:18] Script starting
-[2026-12-06 03:38:18] Pre-flight: checking env vars...
-[2026-12-06 03:38:18]   ok SUPABASE_URL present (40 chars)
-[2026-12-06 03:38:18]   ok SUPABASE_KEY present (208 chars)
-[2026-12-06 03:38:18]   ok DROPBOX_APP_KEY present (15 chars)
-[2026-12-06 03:38:18]   ok DROPBOX_APP_SECRET present (15 chars)
-[2026-12-06 03:38:18]   ok DROPBOX_REFRESH_TOKEN present (64 chars)
-[2026-12-06 03:38:18] Season code: 202627  →  filename: FSA_Records_202627.pdf
-[2026-12-06 03:38:18] Target filename: FSA_Records_202627.pdf
-[2026-12-06 03:38:18] Fetching from Supabase...
-[2026-12-06 03:38:18]   Fetching table: intakes
-[2026-12-06 03:38:19]     HTTP 200 (227987 bytes)
-[2026-12-06 03:38:19]   Fetching table: deliveries
-[2026-12-06 03:38:22]     HTTP 200 (6928912 bytes)
-[2026-12-06 03:38:22]   Fetching table: app_config
-[2026-12-06 03:38:23]     HTTP 200 (48520 bytes)
-[2026-12-06 03:38:23]   Records: intakes=49, daily=66, deliveries=7, pest=16, prod=32, checks=58, venison=9
-[2026-12-06 03:38:23] Backup: building Supabase snapshot...
-[2026-12-06 03:38:23]   Snapshot built and verified: 7683320 bytes
-[2026-12-06 03:38:23] Refreshing Dropbox access token...
-[2026-12-06 03:38:23]   Dropbox token HTTP 200
-[2026-12-06 03:38:23]   ok token refreshed
-[2026-12-06 03:38:25]   ok backup uploaded: /FSA forms and records for emilys charcuterie/automated intake records/backups/supabase_latest.json
-[2026-12-06 03:38:26]   ok backup uploaded: /FSA forms and records for emilys charcuterie/automated intake records/backups/supabase_sun.json
-[2026-12-06 03:38:27]   ok backup uploaded: /FSA forms and records for emilys charcuterie/automated intake records/backups/supabase_month_2026-12.json
-[2026-12-06 03:38:27] Backup: OK - 7683320 bytes, intakes=49, deliveries=531, app_config=14, files=latest+weekday+month
-[2026-12-06 03:38:27] Building Record Provenance section (230 records, 34 flagged)
-[2026-12-06 03:38:27] Building Carcass Declarations (3 records)
-[2026-12-06 03:38:28]   image rotated 90 degrees
-[2026-12-06 03:38:28]   ok inline image placed (350368 bytes)
-[2026-12-06 03:38:28]   image rotated 90 degrees
-[2026-12-06 03:38:28]   ok inline image placed (261784 bytes)
-[2026-12-06 03:38:28]   skipped empty declaration record: ref_carcass_decl_680989
-[2026-12-06 03:38:28] Building Bench Records section
-[2026-12-06 03:38:28] Building Equipment Clean-Down section
-[2026-12-06 03:38:28] Building Periodic Deep Clean section (3 records)
-[2026-12-06 03:38:28] Building Equipment Maintenance section (1 records)
-[2026-12-06 03:38:28] Building Production section (32 records)
-[2026-12-06 03:38:28] Building Pest Control section (16 records)
-[2026-12-06 03:38:28] Building Annual Compliance section
-[2026-12-06 03:38:28]   ok inline image placed (317341 bytes)
-[2026-12-06 03:38:28]   ok inline image placed (190268 bytes)
-[2026-12-06 03:38:28]   ok inline image placed (189878 bytes)
-[2026-12-06 03:38:28]   ok inline image placed (204097 bytes)
-[2026-12-06 03:38:28]   ok inline image placed (200561 bytes)
-[2026-12-06 03:38:28] Building PDF (1103 story elements)
-[2026-12-06 03:38:29] ok PDF generated: FSA_Records_202627.pdf (2558372 bytes)
-[2026-12-06 03:38:29] Reading PDF for Dropbox upload...
-[2026-12-06 03:38:29] Uploading to Dropbox: /FSA forms and records for emilys charcuterie/automated intake records/FSA_Records_202627.pdf
-[2026-12-06 03:38:30]   Dropbox HTTP 200
-[2026-12-06 03:38:30] ok Uploaded to Dropbox: /FSA forms and records for emilys charcuterie/automated intake records/FSA_Records_202627.pdf
-[2026-12-06 03:38:30] === Run completed (GREEN) ===
+[2026-12-07 03:55:22] Script starting
+[2026-12-07 03:55:22] Pre-flight: checking env vars...
+[2026-12-07 03:55:22]   ok SUPABASE_URL present (40 chars)
+[2026-12-07 03:55:22]   ok SUPABASE_KEY present (208 chars)
+[2026-12-07 03:55:22]   ok DROPBOX_APP_KEY present (15 chars)
+[2026-12-07 03:55:22]   ok DROPBOX_APP_SECRET present (15 chars)
+[2026-12-07 03:55:22]   ok DROPBOX_REFRESH_TOKEN present (64 chars)
+[2026-12-07 03:55:22] Season code: 202627  →  filename: FSA_Records_202627.pdf
+[2026-12-07 03:55:22] Target filename: FSA_Records_202627.pdf
+[2026-12-07 03:55:22] Fetching from Supabase...
+[2026-12-07 03:55:22]   Fetching table: intakes
+[2026-12-07 03:55:23]     HTTP 200 (227987 bytes)
+[2026-12-07 03:55:23]   Fetching table: deliveries
+[2026-12-07 03:55:25]     HTTP 200 (6930542 bytes)
+[2026-12-07 03:55:25]   Fetching table: app_config
+[2026-12-07 03:55:26]     HTTP 200 (48520 bytes)
+[2026-12-07 03:55:26]   Records: intakes=49, daily=66, deliveries=7, pest=16, prod=32, checks=58, venison=9
+[2026-12-07 03:55:26] Backup: building Supabase snapshot...
+[2026-12-07 03:55:26]   Snapshot built and verified: 7685194 bytes
+[2026-12-07 03:55:26] Refreshing Dropbox access token...
+[2026-12-07 03:55:26]   Dropbox token HTTP 200
+[2026-12-07 03:55:26]   ok token refreshed
+[2026-12-07 03:55:27]   ok backup uploaded: /FSA forms and records for emilys charcuterie/automated intake records/backups/supabase_latest.json
+[2026-12-07 03:55:28]   ok backup uploaded: /FSA forms and records for emilys charcuterie/automated intake records/backups/supabase_mon.json
+[2026-12-07 03:55:29]   ok backup uploaded: /FSA forms and records for emilys charcuterie/automated intake records/backups/supabase_month_2026-12.json
+[2026-12-07 03:55:29] Backup: OK - 7685194 bytes, intakes=49, deliveries=532, app_config=14, files=latest+weekday+month
+[2026-12-07 03:55:29] Building Record Provenance section (230 records, 34 flagged)
+[2026-12-07 03:55:29] Building Carcass Declarations (3 records)
+[2026-12-07 03:55:29]   image rotated 90 degrees
+[2026-12-07 03:55:29]   ok inline image placed (350368 bytes)
+[2026-12-07 03:55:29]   image rotated 90 degrees
+[2026-12-07 03:55:29]   ok inline image placed (261784 bytes)
+[2026-12-07 03:55:29]   skipped empty declaration record: ref_carcass_decl_680989
+[2026-12-07 03:55:29] Building Bench Records section
+[2026-12-07 03:55:30] Building Equipment Clean-Down section
+[2026-12-07 03:55:30] Building Periodic Deep Clean section (3 records)
+[2026-12-07 03:55:30] Building Equipment Maintenance section (1 records)
+[2026-12-07 03:55:30] Building Production section (32 records)
+[2026-12-07 03:55:30] Building Pest Control section (16 records)
+[2026-12-07 03:55:30] Building Annual Compliance section
+[2026-12-07 03:55:30]   ok inline image placed (317341 bytes)
+[2026-12-07 03:55:30]   ok inline image placed (190268 bytes)
+[2026-12-07 03:55:30]   ok inline image placed (189878 bytes)
+[2026-12-07 03:55:30]   ok inline image placed (204097 bytes)
+[2026-12-07 03:55:30]   ok inline image placed (200561 bytes)
+[2026-12-07 03:55:30] Building PDF (1103 story elements)
+[2026-12-07 03:55:32] ok PDF generated: FSA_Records_202627.pdf (2558372 bytes)
+[2026-12-07 03:55:32] Reading PDF for Dropbox upload...
+[2026-12-07 03:55:32] Uploading to Dropbox: /FSA forms and records for emilys charcuterie/automated intake records/FSA_Records_202627.pdf
+[2026-12-07 03:55:33]   Dropbox HTTP 200
+[2026-12-07 03:55:33] ok Uploaded to Dropbox: /FSA forms and records for emilys charcuterie/automated intake records/FSA_Records_202627.pdf
+[2026-12-07 03:55:33] === Run completed (GREEN) ===
