@@ -1034,7 +1034,30 @@ if intakes:
     rows = [[Paragraph('Batch Code', intake_hdr), Paragraph('Date', intake_hdr), Paragraph('Estate', intake_hdr), Paragraph('Species', intake_hdr), Paragraph('Storage / Temp', intake_hdr), Paragraph('Items', intake_hdr)]]
     for rec in sorted(intakes, key=lambda x: (x.get('date') or ''), reverse=True):
         items_list = rec.get('items', [])
-        items_str = '<br/>'.join([clean(f"{i.get('qty','')} {i.get('unit','')} {i.get('species','')}").strip() for i in items_list])
+        # Fixed 16/12/2026 - Donhead 202627-25 printed "Venison" with no weight
+        # because those items hold the weight in weightG (grams), not qty.
+        # Use qty if given, else weightG as kg, else a provisional figure
+        # marked as such. Never invent a weight.
+        def _item_line(i):
+            _q = str(i.get('qty') or '').strip()
+            _u = str(i.get('unit') or '').strip()
+            if not _q and i.get('weightG') not in (None, ''):
+                try:
+                    _q = f"{float(i['weightG']) / 1000:.3f}".rstrip('0').rstrip('.')
+                    _u = 'kg'
+                except (TypeError, ValueError):
+                    pass
+            if not _q and i.get('qtyProvisional'):
+                _q = f"{i['qtyProvisional']} (provisional)"
+            if not _q:
+                _q = 'weight not recorded'
+                _u = ''
+            _sp = i.get('species', '')
+            _cu = str(i.get('custom') or '').strip()
+            if _cu and _cu.lower() != str(_sp).lower() and len(_cu) <= 30:
+                _sp = f"{_sp} ({_cu})" if _sp else _cu
+            return clean(f"{_q} {_u} {_sp}").strip()
+        items_str = '<br/>'.join([_item_line(i) for i in items_list])
         # SPECIES: every DISTINCT species on the batch, not just the first item.
         # Fixed 06/10/2026 - Donhead 202627-25 holds muntjac, fallow, beef and
         # salmon and printed as "Salmon" because salmon happened to be item [0].
@@ -1058,7 +1081,22 @@ if intakes:
             _st = (_it.get('storage') or '').strip().lower()
             _tmp = (_it.get('temp') or '').strip()
             if _st == 'frozen':
-                _storage_parts.append('Frozen &lt; -18\u00b0C' + (' (' + _tmp + '\u00b0C recorded)' if _tmp else ''))
+                # Fixed 16/12/2026 - Lees Court 09/12 and St Clair 202728-1
+                # arrived CHILLED (3.9 / 4 C) and were frozen on arrival, but
+                # printed "Frozen < -18 C (3.9 C recorded)", which reads as a
+                # breach. A frozen item with an above-zero reading was received
+                # chilled: show it that way, against the chilled limit.
+                try:
+                    _tv = float(_tmp) if _tmp else None
+                except ValueError:
+                    _tv = None
+                if _tv is not None and _tv > 0:
+                    _lim, _why = _chill_limit(dict(_it, storage='Chilled'))
+                    _lim_txt = ('&le; ' + _lim + '\u00b0C <font size=6>(' + _why + ')</font>') if _lim else _why
+                    _storage_parts.append('Received chilled ' + _lim_txt + ' (' + _tmp + '\u00b0C recorded), '
+                                          'then frozen &lt; -18\u00b0C')
+                else:
+                    _storage_parts.append('Frozen &lt; -18\u00b0C' + (' (' + _tmp + '\u00b0C recorded)' if _tmp else ''))
             elif _st == 'chilled':
                 _lim, _why = _chill_limit(_it)
                 if _lim is None:
