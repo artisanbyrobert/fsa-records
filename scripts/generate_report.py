@@ -1107,6 +1107,12 @@ if intakes:
             else:
                 _storage_parts.append(clean(_st) if _st else '?')
         _storage_str = '<br/>'.join(dict.fromkeys(_storage_parts))  # deduplicate while preserving order
+        # Added 16/12/2026 - a reading over the limit must show the corrective
+        # action next to it (Wilton 202627-24 partridge at 5 C was dealt with
+        # on the day, but the register only showed the 5 C).
+        if rec.get('correctiveAction'):
+            _storage_str += ('<br/><font size=6.5 color="#7A4A00"><b>Corrective action:</b> '
+                             + clean(rec['correctiveAction']) + '</font>')
         rows.append([
             Paragraph(clean(rec.get('batchCode','')), intake_cell),
             Paragraph(rec.get('date',''), intake_cell),
