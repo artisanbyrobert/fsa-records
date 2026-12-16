@@ -844,7 +844,7 @@ _hac_sec('3 &nbsp; Process Flow Diagram')
 _flow = [
   [Paragraph('Step', _hhdr), Paragraph('Process step', _hhdr), Paragraph('Key points', _hhdr)],
   [Paragraph('1', _hctr), Paragraph('Intake meat &nbsp;<font color="#18342A"><b>(CCP 1)</b></font>', _hcell),
-     Paragraph('Take core temperature on arrival &mdash; probe <b>between packs</b> if frozen (&lt; -18\u00b0C), probe reading if chilled (&lt; 4\u00b0C). Check for damaged packaging. Remove all outer / shipping packaging at the door so only sealed vac packs pass through and outside contamination is not carried into storage.', _hcell)],
+     Paragraph('Take core temperature on arrival &mdash; probe <b>between packs</b> if frozen (&lt; -18\u00b0C), probe reading if chilled (4\u00b0C or below). Check for damaged packaging. Remove all outer / shipping packaging at the door so only sealed vac packs pass through and outside contamination is not carried into storage.', _hcell)],
   [Paragraph('2', _hctr), Paragraph('Record intake &amp; assign batch number', _hcell),
      Paragraph('Enter delivery details on the intake record; the <b>app generates a unique batch number</b> (cannot be duplicated, reused or left blank). No meat stored or worked without a batch number.', _hcell)],
   [Paragraph('3', _hctr), Paragraph('Move to storage', _hcell),
@@ -857,7 +857,7 @@ story.append(_hac_table(_flow, [24*mm, 78*mm, 165*mm]))
 _hac_sec('4 &nbsp; Hazard Analysis')
 _haz = [
   [Paragraph('Step', _hhdr), Paragraph('Process', _hhdr), Paragraph('Food safety hazard &amp; cause', _hhdr), Paragraph('Likely', _hhdr), Paragraph('Severity', _hhdr), Paragraph('Control measures', _hhdr)],
-  [Paragraph('1', _hctr), Paragraph('Intake meat', _hcell), Paragraph('Bacterial growth from over-temperature meat; physical contamination from damaged packaging or from outer / shipping boxes carried into storage', _hcell), Paragraph('L', _hctr), Paragraph('H', _hctr), Paragraph('Core temp on arrival &mdash; between packs if frozen (&lt; -18\u00b0C), probe if chilled (&lt; 4\u00b0C). Check / reject damaged packaging. Remove outer packaging at the door. Log on intake record.', _hcell)],
+  [Paragraph('1', _hctr), Paragraph('Intake meat', _hcell), Paragraph('Bacterial growth from over-temperature meat; physical contamination from damaged packaging or from outer / shipping boxes carried into storage', _hcell), Paragraph('L', _hctr), Paragraph('H', _hctr), Paragraph('Core temp on arrival &mdash; between packs if frozen (&lt; -18\u00b0C), probe if chilled (4\u00b0C or below). Check / reject damaged packaging. Remove outer packaging at the door. Log on intake record.', _hcell)],
   [Paragraph('2', _hctr), Paragraph('Record &amp; batch', _hcell), Paragraph('Loss of traceability &mdash; meat that cannot be traced to source, date and processor', _hcell), Paragraph('L', _hctr), Paragraph('H', _hctr), Paragraph('Enter details on intake record; app generates a unique batch number. No meat stored or worked without one.', _hcell)],
   [Paragraph('3', _hctr), Paragraph('Storage', _hcell), Paragraph('Bacterial growth from incorrect storage temperature; cross-contamination on handling', _hcell), Paragraph('L', _hctr), Paragraph('H', _hctr), Paragraph('Chiller or freezer as required. Check airflow and fridge / freezer temp against sensor. Store vac packs only.', _hcell)],
 ]
@@ -866,7 +866,7 @@ story.append(_hac_table(_haz, [16*mm, 34*mm, 74*mm, 16*mm, 20*mm, 107*mm]))
 _hac_sec('5 &nbsp; CCP Determination')
 _ccp = [
   [Paragraph('Step', _hhdr), Paragraph('Does this step reduce the hazard to an acceptable level?', _hhdr), Paragraph('Could contamination increase to unacceptable levels here?', _hhdr), Paragraph('Will a later step reduce it to an acceptable level?', _hhdr), Paragraph('CCP?', _hhdr), Paragraph('Justification', _hhdr)],
-  [Paragraph('1 &nbsp; Intake meat', _hcell), Paragraph('Yes', _hctr), Paragraph('&mdash;', _hctr), Paragraph('&mdash;', _hctr), Paragraph('<b>CCP 1</b>', _hctr), Paragraph('The temperature check at the door is the control that confirms the meat is safe (chilled &lt; 4\u00b0C, frozen &lt; -18\u00b0C) and dirty outers are removed here. Contamination is controlled at this step.', _hcell)],
+  [Paragraph('1 &nbsp; Intake meat', _hcell), Paragraph('Yes', _hctr), Paragraph('&mdash;', _hctr), Paragraph('&mdash;', _hctr), Paragraph('<b>CCP 1</b>', _hctr), Paragraph('The temperature check at the door is the control that confirms the meat is safe (chilled 4\u00b0C or below, frozen &lt; -18\u00b0C) and dirty outers are removed here. Contamination is controlled at this step.', _hcell)],
   [Paragraph('2 &nbsp; Record &amp; batch', _hcell), Paragraph('No', _hctr), Paragraph('No', _hctr), Paragraph('&mdash;', _hctr), Paragraph('No', _hctr), Paragraph('A traceability control, not a food-safety-hazard reduction. Recording details and assigning a batch number does not expose or grow contamination. (Critical traceability control all the same.)', _hcell)],
   [Paragraph('3 &nbsp; Storage', _hcell), Paragraph('No', _hctr), Paragraph('Yes', _hctr), Paragraph('Yes', _hctr), Paragraph('No', _hctr), Paragraph('Storage holds the meat; if the chiller / freezer ran warm, bacteria could grow over time, but later use &mdash; taken into the process, or frozen for future use &mdash; then controls it.', _hcell)],
 ]
@@ -877,7 +877,7 @@ _sum = [
   [Paragraph('Field', _hhdr), Paragraph('Detail', _hhdr)],
   [Paragraph('Process step', _hkey), Paragraph('Step 1 &mdash; Meat intake', _hcell)],
   [Paragraph('CCP No.', _hkey), Paragraph('1', _hcell)],
-  [Paragraph('Critical limit', _hkey), Paragraph('&lt; 4\u00b0C if chilled, or &lt; -18\u00b0C if frozen', _hcell)],
+  [Paragraph('Critical limit', _hkey), Paragraph('4\u00b0C or below if chilled, or &lt; -18\u00b0C if frozen', _hcell)],
   [Paragraph('Monitoring', _hkey), Paragraph('Core temperature check on every delivery &mdash; probe reading if chilled, between-pack probe if frozen. Frequency: every intake. Responsibility: Robert.', _hcell)],
   [Paragraph('Records', _hkey), Paragraph('Intake record (app)', _hcell)],
   [Paragraph('Corrective action', _hkey), Paragraph('Reject or isolate any delivery outside the limit; record the deviation and the action taken. Responsibility: Robert.', _hcell)],
@@ -1723,7 +1723,7 @@ story.append(Paragraph('<b>Vulnerable groups:</b> the product is not marketed to
 _hac_sec('4 &nbsp; Basis of the Plan &mdash; Why Cold, and Why No Nitrate')
 story.append(Paragraph('<b>No nitrate.</b> Salt is the sole curing agent by choice. Nitrate is therefore not available as a hurdle against pathogen growth during curing.', _hb))
 story.append(Paragraph('<b>Cold rather than ambient.</b> Standard salami is fermented at ambient, roughly 18&ndash;24&deg;C. Pheasant and partridge are effectively poultry and carry a significantly higher bacterial load than pork or beef, principally <i>Salmonella</i> and <i>Campylobacter</i>. Fermenting these at ambient without nitrate would allow those organisms to multiply during the critical early drying phase.', _hb))
-story.append(Paragraph('<b>The control.</b> Product is held below 4&deg;C from intake through the entire drying process, until water activity 0.82 is reached. This cold chain replaces the nitrate-and-ambient pathway. It is a deliberate, documented and more conservative approach, appropriate to the species used. Once 0.82 is reached the product is shelf stable and moves to ambient below 18&deg;C.', _hb))
+story.append(Paragraph('<b>The control.</b> Product is held at 4&deg;C or below from intake through the entire drying process, until water activity 0.82 is reached. This cold chain replaces the nitrate-and-ambient pathway. It is a deliberate, documented and more conservative approach, appropriate to the species used. Once 0.82 is reached the product is shelf stable and moves to ambient below 18&deg;C.', _hb))
 story.append(Paragraph('<b>The second hurdle.</b> Flora Italiana starter culture is added at the blend stage. It metabolises the added sugar and lowers pH through the cure, continuing once the product moves to ambient where the culture is most active. A falling pH is a recognised hurdle against <i>Listeria monocytogenes</i>, the organism of most concern in a chilled ready-to-eat product.', _hb))
 story.append(Paragraph('<b>Stated limitation.</b> pH is not currently measured or recorded. The hurdle is real and the mechanism is standard, but until pH is measured it is described here rather than monitored, and the plan does not depend on it. Water activity remains the primary control and the plan stands without the pH claim.', _hb))
 
@@ -1732,15 +1732,15 @@ _sflow = [
   [Paragraph('Step', _hhdr), Paragraph('Process step', _hhdr), Paragraph('Temperature', _hhdr), Paragraph('Key points', _hhdr)],
   [Paragraph('S1', _hctr), Paragraph('Draw from storage, defrost', _hcell), Paragraph('0&ndash;4&deg;C', _hctr),
      Paragraph('Frozen meat transferred to chiller, approximately 3 days. <b>No ambient defrost is permitted.</b> Fat is held separately and joins at S2.', _hcell)],
-  [Paragraph('S2', _hctr), Paragraph('Alcohol wash, mince, salt', _hcell), Paragraph('below 4&deg;C', _hctr),
+  [Paragraph('S2', _hctr), Paragraph('Alcohol wash, mince, salt', _hcell), Paragraph('4&deg;C or below', _hctr),
      Paragraph('Wash meat in alcohol above 13% ABV, minimum 60 seconds contact, then drain (garlic blitzed into the alcohol first if the recipe requires it). Wash the diced salted fat the same way. Mince meat and fat together to recipe plate sizes. Add salt at 2.5% of combined weight. Record all contributing batch codes. Decide the number of children from the defrost size and the client order; each child takes its own code.', _hcell)],
-  [Paragraph('S3', _hctr), Paragraph('Make blend per child', _hcell), Paragraph('below 4&deg;C', _hctr),
+  [Paragraph('S3', _hctr), Paragraph('Make blend per child', _hcell), Paragraph('4&deg;C or below', _hctr),
      Paragraph('Add order: sugar, then Flora Italiana starter culture, then garlic if used, then the remaining dry powders. Each ingredient ticked as it goes in. Blend mixed into the rested meat and fat.', _hcell)],
-  [Paragraph('S4', _hctr), Paragraph('Rest mixed blend', _hcell), Paragraph('below 4&deg;C', _hctr),
+  [Paragraph('S4', _hctr), Paragraph('Rest mixed blend', _hcell), Paragraph('4&deg;C or below', _hctr),
      Paragraph('Standard 24 hours, may be shortened under time pressure. Quality control, not a safety step &mdash; it improves texture and filling consistency.', _hcell)],
-  [Paragraph('S5', _hctr), Paragraph('Stuff casings, hang', _hcell), Paragraph('below 4&deg;C', _hctr),
+  [Paragraph('S5', _hctr), Paragraph('Stuff casings, hang', _hcell), Paragraph('4&deg;C or below', _hctr),
      Paragraph('Stuffer deep-cleaned per SOP. Stuff to target wet weight and record it &mdash; this is the baseline the 40% weight loss is measured from. Apply the internal hanging label (batch code, alias, species, flavour, hang date) and hang on rails.', _hcell)],
-  [Paragraph('<b>S6</b>', _hctr), Paragraph('<b>Air dry to shelf stability &nbsp;<font color="#18342A">(CCP 1)</font></b>', _hcell), Paragraph('<b>below 4&deg;C throughout</b>', _hctr),
+  [Paragraph('<b>S6</b>', _hctr), Paragraph('<b>Air dry to shelf stability &nbsp;<font color="#18342A">(CCP 1)</font></b>', _hcell), Paragraph('<b>4&deg;C or below throughout</b>', _hctr),
      Paragraph('Cold chain maintained for the whole drying period. Dry until water activity is 0.82 or below <b>and</b> weight loss is 40% or more. Water activity meter is the primary measure, weight loss the secondary. Mould washed off with vinegar as required.', _hcell)],
   [Paragraph('S7', _hctr), Paragraph('Move to ambient storage', _hcell), Paragraph('below 18&deg;C', _hctr),
      Paragraph('Quality and presentation control, not a CCP. The 18&deg;C ceiling is set by pheasant fat, which is very soft and begins to liquefy around 20&deg;C, seeping into the vac pack and appearing oily. No minimum temperature.', _hcell)],
@@ -1762,7 +1762,7 @@ _shaz = [
   [Paragraph('S2', _hctr), Paragraph('<b>B</b> &mdash; surface bacteria on meat and fat redistributed through the whole batch by mincing', _hcell), Paragraph('Yes', _hctr),
      Paragraph('Alcohol wash above 13% ABV, minimum 60 seconds contact, applied to meat and fat <b>before</b> mincing, then drained. Reduces the surface load entering the mince. See note 6.1.', _hcell), Paragraph('No &mdash; hurdle, not a kill step', _hcell)],
   [Paragraph('S2', _hctr), Paragraph('<b>B</b> &mdash; bacterial growth during handling', _hcell), Paragraph('Yes', _hctr),
-     Paragraph('All work held below 4&deg;C throughout.', _hcell), Paragraph('No &mdash; prerequisite', _hcell)],
+     Paragraph('All work held 4&deg;C or below throughout.', _hcell), Paragraph('No &mdash; prerequisite', _hcell)],
   [Paragraph('S2', _hctr), Paragraph('<b>C</b> &mdash; salt weighed incorrectly, weakening the cure', _hcell), Paragraph('Yes', _hctr),
      Paragraph('Salt calculated at 2.5% of combined meat and fat weight by the app and recorded on the production record.', _hcell), Paragraph('No &mdash; verified at S6', _hcell)],
   [Paragraph('S2', _hctr), Paragraph('<b>B / P</b> &mdash; cross-contamination from the mincer', _hcell), Paragraph('Yes', _hctr),
@@ -1774,13 +1774,13 @@ _shaz = [
   [Paragraph('S3', _hctr), Paragraph('<b>C</b> &mdash; starter culture omitted, or ingredients added out of order', _hcell), Paragraph('Yes', _hctr),
      Paragraph('Add order enforced tick-by-tick in the app: sugar, enzyme, garlic, then the remaining powders.', _hcell), Paragraph('No &mdash; recipe control', _hcell)],
   [Paragraph('S4', _hctr), Paragraph('<b>B</b> &mdash; growth during the rest period', _hcell), Paragraph('Yes', _hctr),
-     Paragraph('Held below 4&deg;C. A texture and filling-consistency step, not a safety step.', _hcell), Paragraph('No', _hcell)],
+     Paragraph('Held at 4&deg;C or below. A texture and filling-consistency step, not a safety step.', _hcell), Paragraph('No', _hcell)],
   [Paragraph('S5', _hctr), Paragraph('<b>B</b> &mdash; contamination from the stuffer', _hcell), Paragraph('Yes', _hctr),
      Paragraph('Stuffer deep-cleaned to the SOP before use and the clean recorded.', _hcell), Paragraph('No &mdash; prerequisite', _hcell)],
   [Paragraph('S5', _hctr), Paragraph('<b>B</b> &mdash; piece weight above target, so drying is slower than assumed', _hcell), Paragraph('Yes', _hctr),
      Paragraph('Target wet weight per casing size; every piece weighed at stuffing and the wet weight recorded as the baseline for the 40% weight loss.', _hcell), Paragraph('No &mdash; input to CCP 1', _hcell)],
   [Paragraph('<b>S6</b>', _hctr), Paragraph('<b>B</b> &mdash; survival or growth of <i>Salmonella</i>, <i>Campylobacter</i>, <i>Listeria</i> and <i>Staph. aureus</i>, and toxin formation, in a ready-to-eat product cured without nitrate', _hcell), Paragraph('<b>Yes</b>', _hctr),
-     Paragraph('<b>Cold chain below 4&deg;C throughout drying, together with reduction of water activity to 0.82 or below.</b>', _hcell), Paragraph('<b>YES &mdash; CCP 1</b>', _hcell)],
+     Paragraph('<b>Cold chain 4&deg;C or below throughout drying, together with reduction of water activity to 0.82 or below.</b>', _hcell), Paragraph('<b>YES &mdash; CCP 1</b>', _hcell)],
   [Paragraph('S6', _hctr), Paragraph('<b>B</b> &mdash; surface mould growth', _hcell), Paragraph('Yes', _hctr),
      Paragraph('Washed with vinegar as required. A corrective action, not routine. Excessive mould is flagged and investigated as poor upstream handling at estate or processor level.', _hcell), Paragraph('No &mdash; corrective action', _hcell)],
   [Paragraph('S6', _hctr), Paragraph('<b>B</b> &mdash; spore-forming organisms (<i>Clostridium</i>, <i>Bacillus</i>), which the alcohol wash does not affect', _hcell), Paragraph('Yes', _hctr),
@@ -1826,7 +1826,7 @@ _sccp = [
   [Paragraph('S3 &nbsp; Make blend', _hcell), Paragraph('Yes', _hctr), Paragraph('No', _hctr), Paragraph('No', _hctr), Paragraph('&mdash;', _hctr),
      Paragraph('Not a CCP. The starter culture contributes a pH hurdle but is not monitored; allergen accuracy is a prerequisite control.', _hcell)],
   [Paragraph('S4 &nbsp; Rest', _hcell), Paragraph('Yes', _hctr), Paragraph('No', _hctr), Paragraph('No', _hctr), Paragraph('&mdash;', _hctr),
-     Paragraph('Not a CCP. Held below 4&deg;C; a quality step affecting texture and filling consistency.', _hcell)],
+     Paragraph('Not a CCP. Held at 4&deg;C or below; a quality step affecting texture and filling consistency.', _hcell)],
   [Paragraph('S5 &nbsp; Stuff and hang', _hcell), Paragraph('Yes', _hctr), Paragraph('No', _hctr), Paragraph('Yes', _hctr), Paragraph('Yes &mdash; S6', _hctr),
      Paragraph('Not a CCP, but the recorded stuffed wet weight is an essential input to the CCP 1 weight-loss measure.', _hcell)],
   [Paragraph('<b>S6 &nbsp; Air dry</b>', _hcell), Paragraph('<b>Yes</b>', _hctr), Paragraph('<b>Yes</b>', _hctr), Paragraph('<b>Yes</b>', _hctr), Paragraph('<b>No later step</b>', _hctr),
@@ -1845,7 +1845,7 @@ _ssum = [
   [Paragraph('CCP No.', _hkey), Paragraph('1 &mdash; the only critical control point in this plan', _hcell)],
   [Paragraph('Hazard', _hkey), Paragraph('Survival or growth of vegetative pathogens and spore-forming organisms in a ready-to-eat, uncooked product cured without nitrate.', _hcell)],
   [Paragraph('Critical limit', _hkey), Paragraph('Water activity <b>0.82 or below</b>, <b>and</b> weight loss of <b>40% or more</b> from the recorded stuffed wet weight. Both must be met.', _hcell)],
-  [Paragraph('Supporting limit', _hkey), Paragraph('Product temperature below 4&deg;C for the whole of the drying period.', _hcell)],
+  [Paragraph('Supporting limit', _hkey), Paragraph('Product temperature 4&deg;C or below for the whole of the drying period.', _hcell)],
   [Paragraph('Monitoring', _hkey), Paragraph('Primary: water activity meter, read on a representative piece from the batch. Secondary: weight loss calculated against the stuffed wet weight recorded at S5. Frequency: weekly during drying, and both measures confirmed before the batch leaves drying. Responsibility: Robert.', _hcell)],
   [Paragraph('Records', _hkey), Paragraph('Production record in the app, carried into this nightly audit report.', _hcell)],
   [Paragraph('Corrective action', _hkey), Paragraph('If either limit is not met, <b>continue drying</b> and re-measure. The batch is not released from CCP 1 and does not proceed to S7 or S8 until both limits are met. Responsibility: Robert.', _hcell)],
@@ -2146,7 +2146,7 @@ Ends: at boned primals and segregated trim, held at 3 °C, ready for salting.
 | Primals produced | Forequarter (shoulders, neck, ribs), saddle (loins, fillets), haunch (legs, rump) |
 | Trim | Taken from all three primals, segregated for salami |
 | Waste | All venison fat, bone, neck trauma meat and rejected meat |
-| Holding after breakdown | 3 °C, working temperature below 4 °C throughout |
+| Holding after breakdown | 3 °C, working temperature 4 °C or below throughout |
 
 ## A3. Intended use and consumers
 
@@ -2165,7 +2165,7 @@ Estate own-kill, examined in the field by the estate's trained person under 853/
 **No, and this plan says so plainly.** Estate own-kill venison entering an approved establishment, processed, and returned to the estate that supplied it, is a scope question that has to be answered by the EHO in writing. It is open, it is recorded in `ref_haccp_gap_analysis`, and this plan is drafted on the assumption that it will be resolved before any product covered by it is sold rather than returned. Nothing in Plans A to C depends on the answer; the scope line does.
 
 **3. Why 7 °C at the larder and not 4 °C?**
-7 °C is the legal chilling figure for large wild game — 853/2004 Annex III Section IV Chapter II paragraph 5. The 4 °C figure belongs to small wild game, Chapter III paragraph 4, and applies to the pheasant and partridge side of this business, not to deer. Once the carcass is inside UK 2820 the house limit is tighter than the law: primals hang at 3 °C and work is done below 4 °C.
+7 °C is the legal chilling figure for large wild game — 853/2004 Annex III Section IV Chapter II paragraph 5. The 4 °C figure belongs to small wild game, Chapter III paragraph 4, and applies to the pheasant and partridge side of this business, not to deer. Once the carcass is inside UK 2820 the house limit is tighter than the law: primals hang at 3 °C and work is done 4 °C or below.
 
 The **insect-proof enclosure** at the estate larder is a separate requirement from the temperature and is not satisfied by it. Flies are controlled by the enclosure; bacteria by the chill.
 
@@ -2177,10 +2177,10 @@ The **insect-proof enclosure** at the estate larder is a separate requirement fr
 | **A2** | **Acceptance and loading — declaration checked, carcass temperature taken and recorded — CCP 1** | **7 °C or below throughout the meat** |
 | A3 | Transport — chill box with frozen 2 L bottles, no heaping | 7 °C or below |
 | A4 | Arrival at UK 2820 — temperature recorded again, carcass hung | 3 °C |
-| A5 | Breakdown into primals — forequarter, saddle, haunch | below 4 °C |
-| A6 | Boning — aitchbone out of the haunch, legs boned, shoulders boned and rolled | below 4 °C |
-| A7 | Trim segregation — trim from all three primals to the salami route; venison fat, bone, damaged and rejected meat out | below 4 °C |
-| A8 | Alcohol wash — every whole chunk washed in alcohol above 13 per cent ABV, then drained | below 4 °C |
+| A5 | Breakdown into primals — forequarter, saddle, haunch | 4 °C or below |
+| A6 | Boning — aitchbone out of the haunch, legs boned, shoulders boned and rolled | 4 °C or below |
+| A7 | Trim segregation — trim from all three primals to the salami route; venison fat, bone, damaged and rejected meat out | 4 °C or below |
+| A8 | Alcohol wash — every whole chunk washed in alcohol above 13 per cent ABV, then drained | 4 °C or below |
 
 Product then leaves this plan: whole muscle to **Plan B**, boned shoulders to **Plan C**, trim to **Annex S**.
 
@@ -2198,12 +2198,12 @@ Hazard types: **B** biological · **C** chemical · **P** physical.
 | A2 | **B** Unfit animal accepted — disease, abnormal behaviour, environmental contamination | Yes | Numbered trained person's declaration checked and filed against the intake record. No declaration, no acceptance. | No — prerequisite (documented intake check) |
 | A3 transport | **B** Temperature rise in transit | Yes | Insulated chill box with frozen 2 L bottles, no heaping, direct journey. Temperature recorded again on arrival at A4. | Covered by CCP 1 |
 | A4 arrival | **B** Growth during hanging | Yes | Butchery fridge at 3 °C, monitored on the daily checks | No — prerequisite (chiller monitoring) |
-| A5 breakdown | **B** Cross-contamination from hide, hair, saw or hands onto exposed muscle | Yes | Skinned carcass only; clean-down SOP for saw, knives and surfaces; hand hygiene; work below 4 °C | No — prerequisite (clean-down and hygiene SOPs) |
+| A5 breakdown | **B** Cross-contamination from hide, hair, saw or hands onto exposed muscle | Yes | Skinned carcass only; clean-down SOP for saw, knives and surfaces; hand hygiene; work 4 °C or below | No — prerequisite (clean-down and hygiene SOPs) |
 | A5 | **P** Bone dust and saw fragments in exposed meat | Yes | Visual inspection at boning; wiped surfaces; damaged surface trimmed away | No — prerequisite |
 | A6 boning | **C** Lead residue around the wound channel from expanding ammunition | Yes | Wound channel and bruised tissue cut out generously and binned at A7, not trimmed into salami. Head-shot animals checked for neck trauma. | No — corrective at A7 |
 | A6 | **P** Shot, bullet fragment, hair, bone chip | Yes | Visual inspection of every piece at boning; damaged tissue removed | No — prerequisite |
 | A7 segregation | **B** Damaged, bloodshot or rejected meat entering product | Yes | Bones, neck trauma meat, rejected meat and all venison fat diverted to the private-use freezer. Never into product. Diversion is recorded. | No — segregation control |
-| A7 | **B** Trim held warm while primals are worked | Yes | Trim boxed and returned to 3 °C between primals; work below 4 °C | No — prerequisite |
+| A7 | **B** Trim held warm while primals are worked | Yes | Trim boxed and returned to 3 °C between primals; work 4 °C or below | No — prerequisite |
 | A8 alcohol wash | **B** Surface bacteria carried forward into the cure or the mince | Yes | Wash in alcohol above 13 per cent ABV, minimum 60 seconds contact, applied before mincing or salting, then drained | No — hurdle, not a kill step. See A7.1 |
 | A8 | **C** Alcohol residue as an undeclared ingredient | No | Processing aid, drained off, not an ingredient of the finished product | No |
 | all | **B** *Trichinella* | No | Not a hazard in deer. Applies to wild boar and other porcine species, which this establishment does not handle. | No |
@@ -2300,12 +2300,12 @@ Two things this plan does **not** claim:
 
 | Step | Process | Temperature |
 |---|---|---|
-| B1 | Whole muscle received from Plan A, washed in alcohol above 13 per cent ABV, drained | below 4 °C |
-| B2 | Salt at 2.5 per cent of raw weight, applied by hand, weight into cure recorded | below 4 °C |
+| B1 | Whole muscle received from Plan A, washed in alcohol above 13 per cent ABV, drained | 4 °C or below |
+| B2 | Salt at 2.5 per cent of raw weight, applied by hand, weight into cure recorded | 4 °C or below |
 | B3a | **Prosciutto:** spring form press, 5 days, drained | 3 °C |
 | B3b | **Loin, fillet, bresaola:** vac packed, 5 days | 3 °C |
-| B4 | Remove from press or vac, drain, collagen wrap and net (prosciutto only), tag with batch code | below 4 °C |
-| **B5** | **Air dry on the rack until shelf stable — CCP 2** | **below 4 °C throughout** |
+| B4 | Remove from press or vac, drain, collagen wrap and net (prosciutto only), tag with batch code | 4 °C or below |
+| **B5** | **Air dry on the rack until shelf stable — CCP 2** | **4 °C or below throughout** |
 | B6 | Move to ambient storage | below 18 °C |
 | B7 | Vac pack, customer label, store | ambient, below 18 °C |
 
@@ -2317,11 +2317,11 @@ Removal from press or vac is 5 days from the salting date. Weight into cure is t
 |---|---|---|---|---|
 | B1 receive and wash | **B** Surface bacteria on the muscle | Yes | Alcohol wash above 13 per cent ABV, 60 seconds minimum, drained. Hurdle, not a kill step. | No — see A6.1 |
 | B2 salt | **C** Under-salting weakens the cure and slows water loss | Yes | Salt calculated as a percentage of the weighed raw piece by the app; both weights recorded on the production record | No — recipe control, verified at CCP 2 |
-| B2 | **B** Growth during salting and handling | Yes | Work below 4 °C, minimal handling time | No — prerequisite |
+| B2 | **B** Growth during salting and handling | Yes | Work 4 °C or below, minimal handling time | No — prerequisite |
 | B3a press | **B** Growth in the press; brine pooling around the meat | Yes | Held at 3 °C. Drained at B4. Spring form press cleaned down per SOP between batches. | No — prerequisite |
 | B3b vac | **B** Anaerobic growth in a vac pack, principally *Clostridium botulinum* | Yes | 3 °C for 5 days only. Salt present from B2. Chilled, short, and followed by drying. Vac is a curing stage, not storage. | No — controlled by time, temperature and salt |
 | B4 wrap and net | **B/P** Contamination from wrap, net, hands or bench | Yes | Clean handling per SOP; single-use collagen wrap; batch code tag applied here | No — prerequisite |
-| **B5 air dry** | **B Survival or growth of *Salmonella*, *Listeria monocytogenes*, *E. coli*, *Staph. aureus* in a ready-to-eat product cured without nitrate** | **Yes** | **Cold chain below 4 °C throughout drying, plus reduction of water activity to the point the product will not support growth** | **CCP 2** |
+| **B5 air dry** | **B Survival or growth of *Salmonella*, *Listeria monocytogenes*, *E. coli*, *Staph. aureus* in a ready-to-eat product cured without nitrate** | **Yes** | **Cold chain 4 °C or below throughout drying, plus reduction of water activity to the point the product will not support growth** | **CCP 2** |
 | B5 | **B** Surface mould during drying | Yes | Wipe with vinegar as required and record. Excessive mould is investigated as an upstream handling problem, not simply wiped off. | No — corrective action |
 | B5 | **B** Case hardening — the outside dries and seals, the centre stays wet, so weight loss reads correct while the core is not stable | Yes | Drying progress tracked from stuffing or from weight into cure, not estimated. Test-string method applied per batch. Water activity read on a cut face, not on the crust. | Covered by CCP 2 |
 | B6 ambient | **quality** Fat softening, oiliness | No — quality | Limit 18 °C | No |
@@ -2347,7 +2347,7 @@ Removal from press or vac is 5 days from the salting date. Weight into cure is t
 |---|---|
 | **Hazard** | Survival or growth of vegetative pathogens in a ready-to-eat, uncooked, whole-muscle product cured with salt alone |
 | **Critical limit** | Water activity **0.82 or below**, **and** weight loss of **40 per cent or more** from the recorded weight into cure. Both must be met. |
-| **Supporting limit** | Product temperature below 4 °C throughout drying |
+| **Supporting limit** | Product temperature 4 °C or below throughout drying |
 | **Primary monitoring** | Water activity meter, read on a cut face of a representative piece — not on the crust |
 | **Secondary monitoring** | Weight loss against the weight into cure recorded at B2. Weighed weekly. Test-string method used to track drying rate through the batch. |
 | **Frequency** | Weekly during drying; both measures confirmed before the batch leaves the rack |
@@ -2424,26 +2424,26 @@ Ready to eat without further cooking, from frozen storage, thawed by the client.
 
 | Step | Process | Temperature |
 |---|---|---|
-| C1 | Shoulders received from Plan A, boned and rolled, alcohol washed | below 4 °C |
-| C2 | Salt at 2.2 per cent, cracked black pepper and coriander seed applied | below 4 °C |
+| C1 | Shoulders received from Plan A, boned and rolled, alcohol washed | 4 °C or below |
+| C2 | Salt at 2.2 per cent, cracked black pepper and coriander seed applied | 4 °C or below |
 | C3 | Cure, vac packed | 3 °C |
 | **C4** | **Cook — water boiler, 3 hours timed from the unit reaching 82 °C from cold — CCP 3** | **82 °C water** |
 | **C5** | **Chill — straight into ice plunge bath, then 3 °C fridge overnight — CCP 4** | **63 °C to below 8 °C within 90 minutes** |
-| C6 | Slice | below 4 °C |
+| C6 | Slice | 4 °C or below |
 | C7 | Vac pack, label, freeze | frozen |
 
 ## C6. Hazard analysis
 
 | Step | Hazard | Significant? | Control measure | CCP? |
 |---|---|---|---|---|
-| C1 receive | **B** Surface bacteria | Yes | Alcohol wash; work below 4 °C | Covered by CCP 3 |
+| C1 receive | **B** Surface bacteria | Yes | Alcohol wash; work 4 °C or below | Covered by CCP 3 |
 | C2 salt and season | **C** Under-salting | Yes | Salt calculated on the weighed piece, recorded | No — recipe control |
 | C2 | **C** Undeclared allergen — mustard, spice blends | Yes | Recipe held in the app, ingredients ticked individually, allergens bold on the label | No — prerequisite (labelling) |
 | C3 cure | **B** Growth during the cure | Yes | 3 °C, vac packed, time limited | No — prerequisite |
 | **C4 cook** | **B Survival of *Salmonella*, *Listeria monocytogenes*, *E. coli* including O157** | **Yes** | **Time and temperature in the boiler, digitally controlled, 3 hours from 82 °C** | **CCP 3** |
 | C4 | **B** *Staph. aureus* enterotoxin already present before cooking | Yes | Heat-stable — not destroyed here. Controlled upstream by CCP 1. | Covered by CCP 1 |
 | **C5 chill** | **B Germination and growth of *Clostridium perfringens* and *Bacillus cereus* spores surviving the cook, during cooling** | **Yes** | **Ice plunge immediately out of the boiler, then 3 °C fridge** | **CCP 4** |
-| C6 slice | **B** Recontamination of a cooked ready-to-eat product with *Listeria monocytogenes* from the slicer, board or hands | Yes | Slicer and boards cleaned and disinfected before use on cooked product; cooked product never handled on a surface used for raw that shift; product below 4 °C while sliced | No — prerequisite, but the highest-consequence prerequisite in this plan. See C6.1 |
+| C6 slice | **B** Recontamination of a cooked ready-to-eat product with *Listeria monocytogenes* from the slicer, board or hands | Yes | Slicer and boards cleaned and disinfected before use on cooked product; cooked product never handled on a surface used for raw that shift; product 4 °C or below while sliced | No — prerequisite, but the highest-consequence prerequisite in this plan. See C6.1 |
 | C7 pack and freeze | **B** Growth between slicing and freezing | Yes | Packed and into the freezer without delay | No — prerequisite |
 | C7 | **C** Wrong label, wrong batch, missing allergen | Yes | Label generated from the stored recipe with the batch code | No — prerequisite |
 
